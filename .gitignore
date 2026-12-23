@@ -1,0 +1,7 @@
+# JavaScript dependencies
+node_modules/
+
+# Build and test output
+/dist/
+/coverage/
+*.tsbuildinfo
